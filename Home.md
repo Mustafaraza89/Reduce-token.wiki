@@ -32,10 +32,6 @@ It has two engines working together:
 
 ---
 
-## How It Works
-
----
-
 ## Installation
 
 ### One-line pip install (recommended)

@@ -59,4 +59,5 @@
 ### 🔗 Quick Links
 - **[GitHub Repository](https://github.com/Mustafaraza89/Reduce-token)**
 - **[Report an Issue](https://github.com/Mustafaraza89/Reduce-token/issues)**
-- **[License (MIT)](https://github.com/Mustafaraza89/Reduce-token/blob/main/LICENSE)**
+- **[License & Copyright](Home#license--copyright)**
+- **[View LICENSE File](https://github.com/Mustafaraza89/Reduce-token/blob/main/LICENSE)**

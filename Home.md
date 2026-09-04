@@ -27,6 +27,7 @@
 12. [Editor Integrations](#editor-integrations)
 13. [Supported Languages](#supported-languages)
 14. [Frequently Asked Questions (FAQ)](#faq)
+15. [License & Copyright](#license--copyright)
 
 ---
 
@@ -290,3 +291,49 @@ Python, TypeScript, JavaScript, Go, Rust, Java, C, C++, C#, Ruby, PHP, Swift, Ko
 
 #### Q: How does it prevent AI thinking monologue?
 ReduceToken embeds strict directive overrides tuned specifically for frontier models (Claude 3.7 Sonnet, Gemini 2.5/Thinking, OpenAI o1/o3-mini). These overrides instruct the model to bypass conversational fillers and output direct code diffs immediately.
+
+---
+
+## License & Copyright
+
+ReduceToken is open-source software licensed under the **[MIT License](https://github.com/Mustafaraza89/Reduce-token/blob/main/LICENSE)**.
+
+**Copyright (c) 2026 Mustafaraza89**
+
+### Plain-English License Breakdown
+
+| Right / Obligation | Permitted? | Detailed Explanation |
+|---|:---:|---|
+| **Commercial Use** | ✅ Allowed | You can use ReduceToken inside proprietary software, commercial SaaS platforms, enterprise agent pipelines, or internal tooling. |
+| **Modification** | ✅ Allowed | You can freely modify, refactor, add languages, change graph logic, or customize specialist roles. |
+| **Distribution** | ✅ Allowed | You can distribute original or modified copies to teammates, clients, or the public. |
+| **Private Use** | ✅ Allowed | You are free to run and modify ReduceToken privately inside your company without being forced to open-source your work. |
+| **Sublicensing** | ✅ Allowed | You can grant sublicenses to distribute the software as part of larger software packages. |
+| **Attribution Requirement** | ⚠️ Required | You must retain the original copyright notice (`Copyright (c) 2026 Mustafaraza89`) and the MIT permission notice in all copies or substantial portions of the software. |
+| **No Warranty / No Liability** | ❌ Disclaimed | The software is provided "as is", without warranty of any kind. The author (Mustafaraza89) bears no liability for any claims or damages. |
+
+### Official MIT License Text
+
+```text
+MIT License
+
+Copyright (c) 2026 Mustafaraza89
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```

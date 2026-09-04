@@ -8,9 +8,31 @@
 - **[Installation](Home#installation)**
   - [macOS / Linux](Home#macos--linux)
   - [Windows Setup](Home#windows)
-  - [Shell Installer](Home#clone--shell-installer)
+  - [Isolated Virtualenv](Home#isolated-virtualenv)
 - **[Quick Start](Home#quick-start)**
-- **[How It Works](Home#how-it-works)**
+- **[Dual-Engine Architecture](Home#how-it-works)**
+
+---
+
+### 👥 Specialist Squad
+- **[Role-Based Slash Commands](Home#specialist-squad)**
+  - [`/review` (Staff Engineer)](Home#specialist-squad)
+  - [`/plan` (Engineering Manager)](Home#specialist-squad)
+  - [`/security` (CSO Threat Model)](Home#specialist-squad)
+  - [`/qa` (QA Lead Tests)](Home#specialist-squad)
+  - [`/ship` (Release Engineer)](Home#specialist-squad)
+  - [`/debug` (Root Cause Tracer)](Home#specialist-squad)
+  - [`/strategy` (Founder Strategy)](Home#specialist-squad)
+
+---
+
+### 🛡️ Risk & MCP Engine
+- **[Objective Risk Scoring](Home#risk-scoring)**
+  - Test Gap Detection
+  - Sensitive Surface Audit
+- **[Native MCP Server](Home#mcp-server)**
+  - Cursor & VS Code Config
+  - MCP Tools Reference
 
 ---
 

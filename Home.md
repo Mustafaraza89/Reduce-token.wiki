@@ -33,3 +33,13 @@ It has two engines working together:
 ---
 
 ## How It Works
+
+---
+
+## Installation
+
+### One-line pip install (recommended)
+
+```bash
+pip install git+https://github.com/Mustafaraza89/Reduce-token.git
+token-reduce setup

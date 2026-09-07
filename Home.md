@@ -128,8 +128,10 @@ ReduceToken features a native, zero-dependency stdio Model Context Protocol (MCP
 
 ### Automatic Editor Configuration
 Running `token-reduce setup` automatically creates:
+- **Google Antigravity**: `.agents/mcp_config.json`
 - **Cursor AI**: `.cursor/mcp.json`
 - **VS Code**: `.vscode/mcp.json`
+- **Claude Desktop**: Auto-merged into `claude_desktop_config.json`
 
 ### Manual Run
 ```bash
@@ -207,10 +209,11 @@ When you run `token-reduce setup`, slash commands are installed globally to `~/.
 | Tool | Integration Method |
 |---|---|
 | **Claude Code** | Global slash commands (`/reduce`, `/reducetoken`, `/review`, `/plan`, `/security`, `/qa`, `/ship`, `/debug`, `/strategy`) |
-| **Cursor AI** | Rules auto-configured in `.cursor/rules/reduce-token.mdc` and native MCP |
-| **Gemini / Antigravity** | Workspace rules configured in `GEMINI.md` |
-| **VS Code** | Command Palette Tasks (`tasks.json`) and native MCP |
+| **Google Antigravity** | Native Skill (`.agents/skills/reduce-token/SKILL.md`), Workspace Rules (`.agents/rules/reduce-token.md` & `GEMINI.md`), and native MCP (`.agents/mcp_config.json`) |
+| **Cursor AI** | Rules auto-configured in `.cursor/rules/reduce-token.mdc` and native MCP (`.cursor/mcp.json`) |
+| **VS Code** | Command Palette Tasks (`tasks.json`) and native MCP (`.vscode/mcp.json`) |
 | **GitHub Copilot** | Configured in `.github/copilot-instructions.md` |
+| **Gemini CLI** | Workspace rules configured in `GEMINI.md` |
 
 ---
 
